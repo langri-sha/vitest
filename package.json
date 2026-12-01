@@ -58,7 +58,7 @@
   "peerDependencies": {
     "vitest": "^5.0.0"
   },
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.24.0",
   "devEngines": {
     "runtime": {
       "name": "node",
