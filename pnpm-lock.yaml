@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       nock:
-        specifier: 15.0.6
-        version: 15.0.6
+        specifier: 15.0.7
+        version: 15.0.7
       tempy:
         specifier: 3.2.0
         version: 3.2.0
@@ -1975,8 +1975,8 @@ packages:
   natural-compare@1.4.0:
     resolution: {integrity: sha512-OWND8ei3VtNC9h7V60qff3SVobHr996CTwgxubgyQYEpg290h9J0buyECNNJexkFm5sOajh5G116RYA1c8ZMSw==}
 
-  nock@15.0.6:
-    resolution: {integrity: sha512-eyOJ1wemcgJZ+PQC3lecfF3gQc2SAmGlQ4mHGfFXcOa/+7v0qjnX+ft/NV2F+4vCwzkXZqik3gS6ZIjh+QcigQ==}
+  nock@15.0.7:
+    resolution: {integrity: sha512-BH7UHCRo/zHX0PT0oyz6RH0KZwkYo6TiSF5eJ3gg8lrvtSW6aKiNAXTmWUbHxmjMfvvrTT0ygl7/WM15XoAthg==}
     engines: {node: '>=22.20.0'}
 
   node-exports-info@1.6.2:
@@ -4647,7 +4647,7 @@ snapshots:
 
   natural-compare@1.4.0: {}
 
-  nock@15.0.6:
+  nock@15.0.7:
     dependencies:
       '@mswjs/interceptors': 0.45.14
     transitivePeerDependencies:
