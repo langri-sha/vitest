@@ -13,7 +13,4 @@ tsconfig*.json
 /change/
 *.test.*
 __snapshots__/
-/*.config.*
-/*.json5
-/*.yaml
 /AGENTS.md
